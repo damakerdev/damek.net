@@ -60,6 +60,7 @@ p {
 .card:hover {
     transform: scale(1);
     background-color: #d22929;
+    box-shadow: 4px 4px 16px #1803034c;
 }
 
 .footer {

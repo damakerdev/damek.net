@@ -13,4 +13,3 @@ const games= defineCollection({
 })
 
 export const collections = { games };
-
