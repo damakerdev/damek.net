@@ -4,9 +4,7 @@ import TopPart from '../components/TopPart';
 import Footer from '../components/Footer';
 import GameCard from '../components/GameCard';
 import { Font } from 'astro:assets';
-import { getCollection } from 'astro:content';
-
-const games = await getCollection('games');
+import games from '../content/games.json';
 ---
 
 <html lang="en">
@@ -23,15 +21,13 @@ const games = await getCollection('games');
 		<TopPart client:load />
 		<div class="container">
 			{
-				games.map(({id, data})=>{
-					return(
+				games.map((game)=>(
 						// <a href={data.link} target="_blank" class={`card ${id}`}>
 						// 	<h3>{data.title}</h3>
 						// 	<p>{data.description}</p>
 						// </a>
-						<GameCard client:load game={data} />
-					)
-				})
+						<GameCard client:load game={game} />
+				))
 			}
 		</div>
 		<Footer />
