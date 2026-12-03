@@ -1,26 +1,26 @@
 [
     {
-        "id": "test",
-        "title": "title",
-        "description": "this is a fun game",
+        "id": "adkal",
+        "title": "AdkalBaji",
+        "description": "Word guessing and charades party game!",
+        "link": "https://damekstudios.com/download-adkalbaji"
+    },
+    {
+        "id": "timedle",
+        "title": "Timedle",
+        "description": "Guess the location based on local time!",
         "link": "https://damek.net/timedle"
     },
     {
-        "id": "test2",
-        "title": "title2",
-        "description": "this is a fun game",
-        "link": "https://damek.net/timedle"
+        "id": "retpoc",
+        "title": "Retpoc",
+        "description": "Dodge paper airplanes as a copterrr!",
+        "link": "https://damekstudios.itch.io/retpoc"
     },
     {
-        "id": "test3",
-        "title": "title3",
-        "description": "this is a fun game",
-        "link": "https://damek.net/timedle"
+        "id": "jhandiburja",
+        "title": "Jhandi Burja",
+        "description": "Test your luck in Jhandi Burja",
+        "link": "https://damekstudios.itch.io/jhandi-burja"
     },
-    {
-        "id": "test4",
-        "title": "title4",
-        "description": "this is a fun game",
-        "link": "https://damek.net/timedle"
-    }
 ]

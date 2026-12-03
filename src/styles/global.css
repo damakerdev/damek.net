@@ -43,23 +43,45 @@ p {
 }
 
 .card {
-    background-color: #ff4949;
+    --card-bg: #ff4949;
+    --card-bg-hover: #d22929;
+    --card-text: #ffffff;
+    --card-glow: rgba(24,3,3,0.3);
+    --card-overlay: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.3) 100%);
+    background-color:var(--card-bg);
     padding: 20px 20px 18px;
     border-radius: 30px;
+    position: relative;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
-    justify-content: end;
-    color: #ffffff;
+    justify-content: space-between;
+    color: var(--card-text);
     text-decoration: none;
-    transition: background-color 200ms ease, box-shadow 200ms ease;
-    min-height: 160px;
+    transform-style: preserve-3d;
+    transition: background-color 200ms ease, box-shadow 250ms ease;
+    min-height: 180px;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: var(--card-overlay),var(--card-bg-image, none);
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+    transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .card:hover {
-    background-color: #d22929;
-    box-shadow: 2px 2px 12px #1803034c;
+    background-color: var(--card-bg-hover);
+    box-shadow: 0 14px 28px var(--card-glow);
 }
 
+.card:hover::before {
+    transform: scale(1.06);
+}
 
 
 .footer {
