@@ -1,11 +1,12 @@
 import React, { useEffect, useRef } from "react";
 
-
 interface GameData {
     id: string;
     title: string;
     description: string;
     link: string;
+    logo?: string;
+    bgImg?: string;
 }
 
 interface GameCardProps {
@@ -77,9 +78,29 @@ export default function GameCard({ game }: GameCardProps){
     },[]);
 
     return (
-        <a ref={cardRef} href={game.link} target="_blank" rel="noreferrer" className={`card ${game.id}`} onMouseMove={rotateWithMouse} onMouseLeave={resetTilt}>
-        	<h3>{game.title}</h3>
-        	<p>{game.description}</p>
+        <a 
+            ref={cardRef} 
+            href={game.link} 
+            target="_blank" 
+            rel="noreferrer" 
+            className={`card ${game.id}`} 
+            style={
+                game.bgImg ? ({"--card-bg-image":`url(${game.bgImg})`} as React.CSSProperties) : undefined
+            }
+            onMouseMove={rotateWithMouse} 
+            onMouseLeave={resetTilt}
+        >
+            <div>
+                {game.logo ? (
+                    <img src={game.logo} alt={game.title} className="card-logo"/>
+                ) : (
+                    <h3>{game.title}</h3>
+                )}
+            </div>
+        
+            <div>
+        	    <p>{game.description}</p>
+            </div>
         </a>
     )
 }
