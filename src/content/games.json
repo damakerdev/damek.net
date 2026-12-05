@@ -15,7 +15,14 @@
         "id": "retpoc",
         "title": "Retpoc",
         "description": "Dodge paper airplanes as a copterrr!",
-        "link": "https://damekstudios.itch.io/retpoc"
+        "link": "https://damekstudios.itch.io/retpoc",
+        "logo": "/logos/retpoc.svg"
+    },
+    {
+        "id": "end2start",
+        "title": "End2Start",
+        "description": "Chain words by their last letter to get points!",
+        "link": "https://damekstudios.itch.io/end2start"
     },
     {
         "id": "jhandiburja",
